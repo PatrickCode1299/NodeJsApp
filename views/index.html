@@ -1,0 +1,52 @@
+<!-- views/index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="/public/style.css">
+  <style>
+    body { font-family: Arial, sans-serif; background: #f4f7f8; margin:0; padding:0; }
+    header { background-color: #4CAF50; color: white; padding: 15px 30px; display:flex; justify-content:space-between; align-items:center; box-shadow:0 2px 4px rgba(0,0,0,0.1); }
+    header h1 { margin:0; font-size:1.5rem; }
+    header nav a { color:white; text-decoration:none; margin-left:15px; font-weight:bold; transition:0.2s; }
+    header nav a:hover { text-decoration:underline; }
+
+    main { max-width:700px; margin:30px auto; padding:20px; background:white; border-radius:8px; box-shadow:0 4px 8px rgba(0,0,0,0.05); }
+    h2 { text-align:center; color:#333; }
+    ul#task-list { list-style:none; padding:0; }
+    ul#task-list li { background:#f9f9f9; margin:10px 0; padding:12px 15px; border-radius:6px; display:flex; justify-content:space-between; align-items:center; transition:0.2s; }
+    ul#task-list li:hover { background:#e0f2e9; }
+    a.button { background:#ff4d4d; color:white; padding:6px 12px; border-radius:4px; text-decoration:none; font-size:0.9rem; transition:0.2s; }
+    a.button:hover { background:#e60000; }
+    .add-task { display:block; width:max-content; margin:20px auto 0 auto; text-decoration:none; background:#4CAF50; color:white; padding:10px 20px; border-radius:6px; font-weight:bold; transition:0.2s; }
+    .add-task:hover { background:#45a049; }
+
+    footer { text-align:center; margin-top:40px; font-size:0.9rem; color:#888; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>📝 Task Manager</h1>
+  <nav>
+    <a href="/signup">Sign Up</a>
+    <a href="/login">Login</a>
+  </nav>
+</header>
+
+<main>
+  <h2>My Tasks</h2>
+  <ul id="task-list">
+    {{tasks}}
+  </ul>
+  <a href="/add" class="add-task">+ Add New Task</a>
+</main>
+
+<footer>
+  Task Manager App — Built with Node.js
+</footer>
+
+</body>
+</html>
